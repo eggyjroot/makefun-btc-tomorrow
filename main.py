@@ -22,6 +22,11 @@ FORECAST = (
 
 
 def main():
+    # The competition gate accepts 1-400 characters of UTF-8 text that
+    # is not only whitespace; refuse to write anything outside it so a
+    # future edit of FORECAST cannot silently produce an invalid entry.
+    if not 1 <= len(FORECAST) <= 400 or not FORECAST.strip():
+        raise SystemExit(f"forecast outside the 1-400 character gate: {len(FORECAST)}")
     out = Path("/output/entry.txt")
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(FORECAST, encoding="utf-8")
