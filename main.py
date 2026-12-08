@@ -2,22 +2,24 @@
 """BTC Tomorrow forecast entry.
 
 Writes one short forecast (price call + causal thesis + invalidation)
-to /output/entry.txt. The R2 call was rebuilt from public market data
-checked on 8 Dec 2026 (see METHOD.md): Monday's $214m FBTC-led ETF
-inflow still failed to hold $48,000 (close $47,428 under a $48,767
-high) while IBIT kept bleeding, and pre-FOMC de-risking leaves the
-$46,067 low exposed to the Dec 9 Deribit max pain at $45,500.
+to /output/entry.txt. The final call was rebuilt from public market
+data checked on 9 Dec 2026 (see METHOD.md): Tuesday's second push
+stalled at $48,168 under Monday's $48,767 high, Monday's $214m
+FBTC-led ETF inflow still could not hold $48,000 while IBIT bled
+-$119.6m, and pre-FOMC de-risking pins price to the Dec 9 Deribit
+max pain at $46,500 above Tuesday's $46,191 low.
 Deterministic: the text is fixed in this file, so every run writes
 identical bytes.
 """
 from pathlib import Path
 
 FORECAST = (
-    "BTC slips to $45,800 by Wednesday 07:00 WIB: Monday's $214m "
-    "FBTC-led ETF inflow still failed to hold $48,000 (close $47,428 "
-    "under a $48,767 high), IBIT kept bleeding (-$119.6m), and "
-    "pre-FOMC de-risking leaves the $46,067 low exposed to Dec 9 max "
-    "pain at $45,500. Dead on a 4-hour close above $48,200."
+    "BTC drifts to $46,500 by Wednesday 07:00 WIB: Tuesday's second "
+    "push stalled at $48,168 under Monday's $48,767 high, Monday's "
+    "$214m FBTC-led inflow still could not hold $48,000 while IBIT "
+    "bled -$119.6m, and pre-FOMC de-risking pins price to Dec 9 max "
+    "pain at $46,500 above Tuesday's $46,191 low. Dead on a 4-hour "
+    "close above $48,200."
 )
 
 

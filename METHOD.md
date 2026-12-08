@@ -1,5 +1,21 @@
 # Method — BTC Tomorrow call for Wednesday 9 Dec 2026, 07:00 WIB
 
+## Final revision A3 (9 Dec 2026, ~02:00 WIB, verified again 04:05 WIB)
+
+The final entry replaces the R2 call with $46,500. Tuesday's second
+push stalled at $48,168 under Monday's $48,767 high; Monday's final
+Farside print was +$214.0m net (FBTC +$340.4m, IBIT −$119.6m) yet
+price still could not hold $48,000; Dec 9 Deribit max pain moved to
+$46,000–$46,500 (TRdesk $46,500) above Tuesday's $46,191 low. With
+~5h left and 9 Dec ATM IV ≈ 76%, σ₅ₕ ≈ 1.82%: $46,500 is −1.31σ
+(retest of Tuesday's low, then the max-pain pin into the 08:00 UTC
+expiry), while the old $45,800 had become −2.12σ with no scheduled
+trigger. The 03:00 WIB 4-hour close printed $47,658.3 (Kraken),
+below the $48,200 invalidation; spot at submit ≈ $47,42x (Kraken
+$47,419.80, Coinbase $47,428.19). A3 beat A2 in both the AI jury
+(23 vs 20 of 25) and the trader-reader jury, and on market-accuracy
+grounds. Invalidation unchanged: a 4-hour close above $48,200.
+
 ## Data snapshot (8 Dec 2026, ~11:06 WIB)
 
 - Spot: Coinbase $47,055; CoinGecko $47,062 (−0.29% 24h); Kraken $47,058;
